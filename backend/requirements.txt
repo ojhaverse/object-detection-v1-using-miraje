@@ -1,0 +1,5 @@
+cactus-compute==4.4.1
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
