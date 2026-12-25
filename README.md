@@ -156,3 +156,11 @@ backend\.venv\Scripts\python.exe backend\stage1_test.py "path\to\photo.jpg"
 - **App made by:** [@ojhaverse](https://github.com/ojhaverse)
 
 This is an independent project and is not affiliated with Cactus Compute.
+
+## License
+
+The app code in this repo is released under the [MIT License](LICENSE).
+
+**Mirage is not my work and is not covered by that license.** The model and the `cactus-compute` package
+belong to Cactus Compute. They are not included in this repo; they are downloaded when you run the app.
+They, and the other libraries and fonts listed above, keep their own licenses.
